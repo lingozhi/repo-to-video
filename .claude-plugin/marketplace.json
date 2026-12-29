@@ -1,0 +1,17 @@
+{
+  "name": "repo-to-video",
+  "owner": {
+    "name": "lingozhi",
+    "url": "https://github.com/lingozhi"
+  },
+  "metadata": {
+    "description": "Generate fast-cut 15-second voiced Product Hunt & X launch videos directly from any Git repository or README."
+  },
+  "plugins": [
+    {
+      "name": "repo-to-video",
+      "source": "./",
+      "description": "Scan a local codebase or README, draft a 3x5s fast-cut launch video storyboard for $0 (--dry-run), and render + stitch a <5MB voiced launch.mp4."
+    }
+  ]
+}

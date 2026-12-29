@@ -1,0 +1,21 @@
+{
+  "name": "repo-to-video",
+  "description": "Turn any codebase, README.md, or product brief into a fast-paced 15-second voiced Product Hunt & X launch video (<5MB MP4) with $0 offline --dry-run storyboarding.",
+  "version": "0.1.0",
+  "author": {
+    "name": "lingozhi",
+    "url": "https://github.com/lingozhi/repo-to-video"
+  },
+  "homepage": "https://github.com/lingozhi/repo-to-video",
+  "repository": "https://github.com/lingozhi/repo-to-video",
+  "license": "MIT",
+  "keywords": [
+    "video-generator",
+    "launch-video",
+    "product-hunt",
+    "indie-hacker",
+    "ai-video",
+    "agent-skills",
+    "claude-code"
+  ]
+}
