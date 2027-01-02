@@ -6,6 +6,7 @@ Turn any local Git repository or `README.md` into a **fast-cut 15-second voiced 
 - **Anti-Slop Fast-Cut Pacing**: Every 5-second shot is scripted into 3 explicit `~1.6s` visual + spoken audio beats (`01 (0–1.6s)` → `02 (1.6–3.3s)` → `03 (3.3–5.0s)`) with native lip-sync voiceover and UI/terminal foley — eliminating slow-motion AI drift.
 - **Social-Ready `< 5 MB` Delivery**: Automatically normalizes and stitches all 3 shots via `ffmpeg` (`H.264 yuv420p + AAC +faststart`, auto-CRF capped `< 5 MB`) for instant inline playback on X, Product Hunt, Show HN, and GitHub READMEs.
 - **Zero Python Dependencies**: Pure Python 3.9+ standard library (`urllib`, `json`, `subprocess`).
+- **1-Click Browser Studio Preview**: [Test Seedance 2.6 Lip-Sync Online (`$0.0265/s`)](https://open.scenepond.ai/en/studio?mode=videos&model=scenepond-js%2Fseedance-2.6-flash%2Ftext-to-video&remix=1&clip=seedance-dialogue&utm_source=github&utm_medium=readme&utm_campaign=repo_to_video) · [CLI & API Key (`$1` Non-Expiring Start)](https://open.scenepond.ai/en/cli?utm_source=github&utm_medium=readme&utm_campaign=repo_to_video)
 
 ---
 
@@ -40,7 +41,7 @@ Then ask your coding agent:
 
 ## Render a Live Voiced `launch.mp4`
 
-1. **Authenticate once** (pay-per-second via [Scenepond `/v1/tasks`](https://open.scenepond.ai/en/cli?utm_source=github&utm_medium=repo_to_video&utm_campaign=readme) — starts from `$1` top-up, no monthly subscription, `$0` charged if an async task fails):
+1. **Authenticate once** (pay-per-second via [Scenepond `/v1/tasks`](https://open.scenepond.ai/en/cli?utm_source=github&utm_medium=readme&utm_campaign=repo_to_video) — starts from `$1` top-up, no monthly subscription, `$0` charged if an async task fails):
    ```bash
    npx -y scenepond auth login
    # or set: export SCENEPOND_API_KEY="sk-..."
@@ -78,7 +79,8 @@ python3 scripts/repo_to_video.py --storyboard ./storyboard.json --out ./launch.m
 | :--- | :--- | :--- |
 | `scenepond-js/seedance-2.6-flash/text-to-video` *(default)* | Crisp fast-cut UI/studio motion + native spoken English/Chinese voice | `~$0.26` (480p) / `~$0.40` (720p) |
 | `scenepond-ks/kling-v4.5-preview/text-to-video` | High-contrast 10-beat action choreography & mechanical foley | `~$0.26` (480p) / `~$0.53` (720p) |
-| `scenepond-ns/muse-video-2.0/text-to-video` | Ultra-low-cost silent/ambient B-roll storyboard drafts | `~$0.14` (480p) / `~$0.29` (720p) |
+| `scenepond-js/seedance-2.0-mini/text-to-video` | Silent motion storyboard drafts (`$0.0132/s`, ~75s per `$1`) | `~$0.20` (480p) |
+| `scenepond-ns/muse-video-2/text-to-video` | Ultra-low-cost silent/ambient B-roll storyboard drafts | `~$0.14` (480p) / `~$0.29` (720p) |
 
 ---
 
